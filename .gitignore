@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Production builds
+android/app/build/
+android/build/
+
+# Expo
+.expo/
+dist/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db

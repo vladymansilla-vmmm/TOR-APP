@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "TOR",
+    "slug": "tor-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logotor.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logotor.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a237e",
+      "duration": 3000
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Esta app necesita acceso a la cámara para tomar fotos de observaciones de seguridad.",
+        "NSPhotoLibraryUsageDescription": "Esta app necesita acceso a la galería para seleccionar fotos de observaciones.",
+        "NSPhotoLibraryAddUsageDescription": "Esta app necesita permiso para guardar fotos en tu galería."
+      },
+      "bundleIdentifier": "com.confipetrol.tarjetaobservacion"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a237e"
+      },
+      "package": "com.confipetrol.tarjetaobservacion",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.ACCESS_MEDIA_LOCATION"
+      ],
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "La app necesita acceso a tu galería para seleccionar fotos de observaciones.",
+          "cameraPermission": "La app necesita acceso a tu cámara para tomar fotos de observaciones.",
+          "allowMultipleSelection": true
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Permite acceder a tus fotos para incluirlas en los reportes PDF.",
+          "savePhotosPermission": "Permite guardar fotos en tu galería.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "tor-app-project"
+      }
+    },
+    "newArchEnabled": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "torappfuncional",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "axios": "^1.13.2",
+    "expo": "54.0.23",
+    "expo-camera": "~17.0.9",
+    "expo-file-system": "~19.0.17",
+    "expo-image-picker": "~17.0.8",
+    "expo-intent-launcher": "~13.0.7",
+    "expo-mail-composer": "~15.0.7",
+    "expo-media-library": "~18.2.0",
+    "expo-print": "~15.0.7",
+    "expo-sharing": "~14.0.7",
+    "expo-status-bar": "~3.0.8",
+    "expo-system-ui": "^6.0.8",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-fs": "^2.20.0",
+    "xlsx": "^0.18.5"
+  },
+  "private": true,
+  "devDependencies": {
+    "@react-native-community/cli": "^20.0.2",
+    "@react-native-community/cli-platform-android": "^20.0.2",
+    "@react-native/metro-config": "^0.82.1",
+    "metro": "^0.83.3",
+    "metro-config": "^0.83.3"
+  }
+}
